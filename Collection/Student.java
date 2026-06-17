@@ -25,7 +25,7 @@ public class Student {
         al.add(s3);
         al.add(s4);
 
-     /*   for (Student i : al) {
+       for (Student i : al) {
             System.out.println("Id:"+i.id+" "+"Name:"+i.name);
         }
         System.out.println(" ");
@@ -35,7 +35,6 @@ public class Student {
             System.out.println("Id:"+i.id+" "+"Name:"+i.name);
         }
 
-*/
         for (Student i : al) {
             if (i.id == 03) {
                 i.name = "ll";
